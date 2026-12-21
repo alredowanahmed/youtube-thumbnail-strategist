@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Thumbnail Strategist"
+  short_description: "Plan and improve YouTube thumbnail concepts"
+  default_prompt: "Use $youtube-thumbnail-strategist to create a complete YouTube thumbnail strategy for this video: provide 10 title options, five distinct visual routes, a pre-shoot brief, and three differentiated thumbnail concepts."
